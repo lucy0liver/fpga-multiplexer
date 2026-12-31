@@ -1,0 +1,13 @@
+build/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+xsim.dir/
+*.cache/
+*.sim/
+*.runs/
+*.hw/
+*.ip_user_files/

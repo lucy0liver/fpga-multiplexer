@@ -76,4 +76,3 @@ Alternatively, create an RTL project in Vivado, add `rtl/mux2.v` as a design sou
 ## Next step
 
 Assign switches and an LED using the Basys 3 constraints, build the bitstream and test the selection behaviour on the physical board. Record those results once tested.
-

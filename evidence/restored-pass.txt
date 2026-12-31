@@ -1,0 +1,6 @@
+Selected console excerpt from Vivado 2025.2, 30 December 2026, 11:34:13.
+Simulation top: tb_mux2
+PASS: all 8 input combinations passed
+$finish called at time : 80 ns
+
+Transcribed from the recorded console output; not a full raw simulator log.
