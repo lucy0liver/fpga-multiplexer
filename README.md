@@ -112,6 +112,6 @@ Create a Vivado RTL project for `xc7a35tcpg236-1`. Add `rtl/mux2.v` as a design 
 
 Run synthesis, implementation and Generate Bitstream. In Hardware Manager, open the target, select the FPGA and use Program Device to load the generated `mux2.bit`. Apply the switch combinations above and check LD0. A JTAG load is volatile: the mux must be loaded again after power removal unless separately written to configuration flash.
 
-## Next step
+## Related project: four-bit counter
 
-A four-bit counter with synchronous reset and enable, to introduce stored state and clocked logic. This extension has not yet been completed.
+The [counter project](counter/README.md) adds synchronous reset, enable and a one-second board enable. All 27 core simulation checks and the manual Basys 3 tests passed. It includes the Verilog, testbench, pin constraints and test records.

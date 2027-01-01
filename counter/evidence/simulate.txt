@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+PASS: all 27 counter checks passed
+$finish called at time : 266 ns : File "C:/Users/lucy0/Documents/Lucy Docs/FPGA Personal Projects/counter_intro/counter_intro.srcs/sim_1/new/tb_counter4.v" Line 122
