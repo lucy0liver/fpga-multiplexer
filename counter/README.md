@@ -2,7 +2,13 @@
 
 My second FPGA exercise extends the multiplexer work to clocked storage. I wrote a four-bit counter, verified it with a self-checking testbench, then added a Basys 3 wrapper so the LEDs count at a visible rate.
 
-**Status:** all 27 core-counter simulation checks passed at 266 ns. Synthesis, implementation and bitstream generation completed, and all manual board tests passed on 1 January 2027. A board demonstration video is awaiting attachment and review.
+**Status:** all 27 core-counter simulation checks passed at 266 ns. Synthesis, implementation and bitstream generation completed, and all manual board tests passed on 1 January 2027.
+
+[Download the Basys 3 demo (MP4, 25 seconds, silent)](https://raw.githubusercontent.com/lucy0liver/fpga-multiplexer/main/counter/evidence/counter4-board.mp4) · [Board tests and timestamps](evidence/board-tests.md)
+
+![LD3 to LD0 show 1111, 0000 and 0001 in three frames one second apart](evidence/counter4-wrap.jpg)
+
+At 15, 16 and 17 seconds, the four LEDs show 15, 0 and 1. The counter wraps because four bits can only store values from 0 to 15.
 
 ## Core behaviour
 

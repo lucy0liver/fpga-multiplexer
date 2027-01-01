@@ -4,6 +4,8 @@ My introductory FPGA project: a two-input, one-bit multiplexer written in Verilo
 
 **Status:** behavioral simulation passed all eight binary input combinations. On 1 January 2027, I programmed the Basys 3 and manually checked all eight switch combinations against the same truth table; all eight passed.
 
+**Second project** - [Four-bit counter](counter/) with [Basys 3 video and test results](counter/evidence/board-tests.md).
+
 ## What the circuit does
 
 The select input chooses which data input reaches the output:
@@ -111,7 +113,3 @@ The photographs show representative output states. The eight-case results above 
 Create a Vivado RTL project for `xc7a35tcpg236-1`. Add `rtl/mux2.v` as a design source and `constraints/basys3_mux.xdc` as a constraints source, with `mux2` as the top module. Add `sim/tb_mux2.v` as a simulation source to repeat the simulation separately.
 
 Run synthesis, implementation and Generate Bitstream. In Hardware Manager, open the target, select the FPGA and use Program Device to load the generated `mux2.bit`. Apply the switch combinations above and check LD0. A JTAG load is volatile: the mux must be loaded again after power removal unless separately written to configuration flash.
-
-## Related project: four-bit counter
-
-The [counter project](counter/README.md) adds synchronous reset, enable and a one-second board enable. All 27 core simulation checks and the manual Basys 3 tests passed. It includes the Verilog, testbench, pin constraints and test records.
